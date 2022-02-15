@@ -11,5 +11,5 @@ PROCEDIMIENTO MONTAJE
 
 Para comenzar con el procedimiento de montaje hicimos una serie de pruebas de varios teclados matriciales y tras obtener un resultado positivo decidimos implementarle el Arduino. En nuestro caso usamos el Arduino Mega. Una vez que todo estuviese todo unido empezamos con el diseño de nuestra PCB que llevaria el Arduino, resistencias y rastro de pines.
 
-
+![https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Captura%20de%20pantalla%202022-02-15%20093621.png?raw=true](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Captura%20de%20pantalla%202022-02-15%20093621.png?raw=true)
 
