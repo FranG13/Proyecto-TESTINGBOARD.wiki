@@ -1,6 +1,7 @@
 Welcome to the Proyecto-TESTINGBOARD wiki!
 
 META
+
 En este proyecto podemos diferenciar dos objetivos principales.
 
 Uno de los objetivos principales es satisfacer al cliente que en nuestro caso seria la empresa LAYME.
@@ -13,3 +14,8 @@ Para comenzar con el procedimiento de montaje hicimos una serie de pruebas de va
 
 ![https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Captura%20de%20pantalla%202022-02-15%20093621.png?raw=true](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Captura%20de%20pantalla%202022-02-15%20093621.png?raw=true)
 
+Después, metimos en el programa Circuitcam y imprimimos la placa en el impresor LPKF. En total imprimimos dos placas una para nosotros y otra para el cliente.
+
+Hay que tener en cuenta que estas placas están impresas por las dos caras y  las hemos soldado por las dos caras.
+
+![https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/PCB%20Proyecto.png?raw=true](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/PCB%20Proyecto.png?raw=true)
