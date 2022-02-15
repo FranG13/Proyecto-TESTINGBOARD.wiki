@@ -24,5 +24,8 @@ FUNCIONAMIENTO
 
 El funcionamiento de nuestro proyecto lo dividiremos en varias partes:
 
-En primer lugar procederemos a comprobar los Leds de cada teclado matricial. Mediante el Arduino Mega y unos cables macho-hembra conectaremos los pines de cada tira de Teclado Matricial a Arduino. Para poder comprobar los Leds hemos utilizado la siguiente programación en Arduino:
+En primer lugar, procederemos a comprobar los Leds de cada teclado matricial. Mediante el Arduino Mega y unos cables macho-hembra conectaremos los pines de cada tira de Teclado Matricial a Arduino. Para poder comprobar los Leds hemos utilizado la siguiente programación en Arduino:
 [https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Comprobaci%C3%B3n%20Leds.ino](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Comprobaci%C3%B3n%20Leds.ino)
+
+En segundo lugar, procederemos a comprobar los diferentes pulsadores de cada teclado Matricial. Haremos el mismo procedimiento que el paso anterior pero esta vez con los pulsadores. Hemos utilizado el siguiente programa para poder comprobarlos:
+[https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Primer%20Programa%20Pulsadores.ino](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Primer%20Programa%20Pulsadores.ino)
