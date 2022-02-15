@@ -51,4 +51,7 @@ PRESUPUESTO
 
 ![https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Presupuesto%20Proyecto.png?raw=true](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/Presupuesto%20Proyecto.png?raw=true)
 
+CONCLUSIONES
+
+Las conclusiones que hemos obtenido del reto han sido que hemos aprendido mucho sobre este reto y aunque nos haya en ocasiones sacarlo adelante nos hemos esforzado mucho y lo hemos llevado adelante.
 
