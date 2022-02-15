@@ -38,3 +38,13 @@ Hemos usado varios materiales para poder realizar el proyecto:
 
 https://docs.google.com/spreadsheets/d/1bzvRAUErO1g9ETnqPWF4pQeHh1hCSyPV_rlebFx4THE/edit?usp=sharing
 
+Processing
+
+¿Qué es Processing?
+
+Processing es un dialecto de Java que fue diseñado para el desarrollo del arte gráfico, para las animaciones y aplicaciones gráficas de todo tipo. Desarrollado por artistas y para artistas. Es un software basado en Java y por lo tanto, multiplataforma.
+
+Hemos utilizado Processing para poder visualizar cuando es pulsada una tecla en el Teclado Matricial o se enciende un Led. Para esto utilizamos el siguiente programa:
+
+
+
