@@ -36,5 +36,5 @@ MATERIALES
 
 Hemos usado varios materiales para poder realizar el proyecto:
 
-https://docs.google.com/spreadsheets/d/e/2PACX-1vRgWZqX6O3B1NPeNpXnwIFmXo4F8a52QrtmTLRfkbrOtE7-Y9zrodEoFOdbnPm-tdZVFvLKePtSnC-T/pubhtml
+https://docs.google.com/spreadsheets/d/1bzvRAUErO1g9ETnqPWF4pQeHh1hCSyPV_rlebFx4THE/edit?usp=sharing
 
