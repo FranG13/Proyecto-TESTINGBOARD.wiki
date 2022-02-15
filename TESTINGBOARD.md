@@ -29,3 +29,6 @@ En primer lugar, procederemos a comprobar los Leds de cada teclado matricial. Me
 
 En segundo lugar, procederemos a comprobar los diferentes pulsadores de cada teclado Matricial. Haremos el mismo procedimiento que el paso anterior pero esta vez con los pulsadores. Hemos utilizado el siguiente programa para poder comprobarlos:
 [https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Primer%20Programa%20Pulsadores.ino](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Primer%20Programa%20Pulsadores.ino)
+
+En tercer lugar, hay que recalcar que a parte del programa Arduino hemos utilizado Processing. Lo que queremos conseguir con Processing es que cada vez que se haya pulsado una tecla en cualquier teclado Matricial aparezca en una pantalla. Esta tecla puede aparecer en la forma de rectangulo y haremos lo mismo cuando se enciendan los Leds del teclado, una vez se enciendan que nos aparezca un circulo en la pantalla. Y una vez haga estas dos comprobaciones nos aparezca en pantalla un OK.
+
