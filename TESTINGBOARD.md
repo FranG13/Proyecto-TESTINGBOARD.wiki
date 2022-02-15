@@ -19,3 +19,10 @@ Después, metimos en el programa Circuitcam y imprimimos la placa en el impresor
 Hay que tener en cuenta que estas placas están impresas por las dos caras y  las hemos soldado por las dos caras.
 
 ![https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/PCB%20Proyecto.png?raw=true](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Fotos/PCB%20Proyecto.png?raw=true)
+
+FUNCIONAMIENTO
+
+El funcionamiento de nuestro proyecto lo dividiremos en varias partes:
+
+En primer lugar procederemos a comprobar los Leds de cada teclado matricial. Mediante el Arduino Mega y unos cables macho-hembra conectaremos los pines de cada tira de Teclado Matricial a Arduino. Para poder comprobar los Leds hemos utilizado la siguiente programación en Arduino:
+[https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Comprobaci%C3%B3n%20Leds.ino](https://github.com/FranG13/Proyecto-TESTINGBOARD/blob/main/Arduino/Comprobaci%C3%B3n%20Leds.ino)
